@@ -1,0 +1,4 @@
+- [Home](Home)
+- [Architettura distribuita](Architettura)
+- [Dati e collaudo](Dati-e-collaudo)
+- [Sviluppo](Sviluppo)
