@@ -7,7 +7,7 @@
 | Analisi e dati | `dashboard/fleet.py`, `history.py`, `gtfs_report.py` e `performance.py` classificano, ricostruiscono e aggregano i dati. I file SQL definiscono l’accesso in lettura alle posizioni e allo storico. |
 | Dati statici | Le geometrie e gli orari derivano dal GTFS AMTS. Il catalogo mezzi mantiene l’origine documentale dei dati. |
 
-I percorsi indicano l’organizzazione del progetto in uso. Il repository del codice è appena creato e l’importazione dei sorgenti va concordata con chi collabora.
+I sorgenti sono nel branch `main`. Il README del repository descrive come aprire la demo locale con dati simulati e come eseguire i test del collector.
 
 ## Collaborare su GitHub
 
@@ -17,7 +17,7 @@ Il repository del codice si clona così.
 git clone https://github.com/andrealeonardii/tesina-amts.git
 ```
 
-Dopo l’importazione iniziale, lavorare su un branch, verificare la modifica localmente e aprire una pull request verso il branch principale. Per una modifica alla pipeline verificare importazione, deduplicazione e timestamp delle posizioni. Per la web app verificare autenticazione, pagina interessata, caso senza dati e lettura dello storico.
+Per ogni modifica creare un branch, verificare il lavoro localmente e aprire una pull request verso `main`. Per una modifica alla pipeline verificare importazione, deduplicazione e timestamp delle posizioni. Per la web app verificare autenticazione, pagina interessata, caso senza dati e lettura dello storico.
 
 La wiki ha un repository Git separato. Le pagine sono file Markdown. Si possono modificare dalla scheda **Wiki** oppure aggiornare nel checkout dedicato.
 
